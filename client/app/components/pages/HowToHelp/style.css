@@ -1,0 +1,44 @@
+.HowToHelpGrid
+{
+    display: flex;
+
+    padding-top: 5em;
+    padding-bottom: 5em;
+    padding-left: 8.125em;
+}
+
+.HowToHelpLeft
+{
+    display: flex;
+    flex-direction: column;
+    gap: 3.125em;
+
+    width: 62.5em;
+}
+
+.HowToHelpText
+{
+    font-size: 1.5em;
+    text-align: justify;
+    padding-right: 5em;
+}
+.HowToHelpRight 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 57.5em;
+    margin-bottom: 7em;
+    padding-right: 5em;
+}
+
+.HowToHelpRight iframe
+{
+    border-width: 0.313em;
+    border-style: solid;
+    border-color: #C4C4C4;
+
+    width: 50em;
+    height: 34.375em;
+}

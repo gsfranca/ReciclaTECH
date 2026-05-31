@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=LINE+Seed+JP&display=swap');
+
+:root {
+  --background: #f6f6f6;
+  --primary-font: 'Roboto', sans-serif;
+  --secondary-font: 'LINE Seed JP', sans-serif;
+  --primary-color: #CA8300;
+  --secondary-color: #083218;
+}
+html{
+   scroll-behavior: smooth;
+}
+body {
+  background: var(--background);
+  font-family: var(--primary-font);
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,49 @@
+.OurGoalsGrid
+{
+    display: flex;
+}
+
+.OurGoalsLeft
+{
+    display: flex;
+    flex-direction: column;
+    gap: 3.125em;
+
+    width: 62.5em;
+    padding-top: 5em;
+    padding-bottom: 5em;
+    padding-left: 8.125em;
+    
+}
+
+.OurGoalsLeft a
+{
+    font-size: 1.875em;
+    font-family: var(--secondary-font);
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+
+    background-color: var(--secondary-color);
+    padding: 1em 1em;
+    border-radius: 1em;
+
+}
+
+.OurGoalsText
+{
+    font-size: 1.5em;
+    text-align: justify;
+}
+
+.OurGoalsRight
+{
+    background-image: url("/ourGoal_img.png");
+    background-size: 43em;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    width: 57.5em;
+    height: auto;
+}

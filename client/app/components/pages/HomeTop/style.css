@@ -1,0 +1,68 @@
+.HomeTopGrid
+{
+    background-image: url("/home_background.png");
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+.HomeTopMenu
+{
+    font-size: 1.3em;
+
+    display: flex;
+    gap: 3.75em;
+    padding: 1.875em 3.75em;
+}
+
+.HomeTopMenu a
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.HomeTopContent
+{
+    padding-left: 7.188em;
+    padding-top: 11.438em;
+    width: 28.125em;
+    display: flex;
+    flex-direction: column;
+    gap: 1.875em;
+}
+
+.HomeTopContent h1
+{
+    font-size: 4.063em;
+    font-family: var(--secondary-font);
+    font-weight: bold;
+    color: white;
+
+    margin: 0;
+}
+
+.HomeTopContent p
+{
+    font-size: 2.188em;
+    font-family: var(--secondary-font);
+    color: white;
+
+    margin: 0;
+}
+
+.HomeTopContent a
+{
+    font-size: 1.875em;
+    font-family: var(--secondary-font);
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+
+    background-color: var(--primary-color);
+    padding: 1.25em 1em;
+    border-radius: 1em;
+
+    margin: 0;
+}
